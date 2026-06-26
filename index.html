@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Luxury Fashion Store</title>
+
+<meta name="description" content="Premium Fashion Store">
+<meta name="keywords" content="Fashion, Clothing, Shirts, Jackets">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<a href="https://wa.me/923143018778"
+class="whatsapp-btn"
+target="_blank">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<body>
+
+<div class="animated-bg"></div>
+
+<div class="floating-circles">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<!-- Preloader -->
+<div id="preloader">
+    <div class="loader"></div>
+    <h2>Luxury Fashion Store</h2>
+</div>
+
+<!-- Navbar -->
+ <div class="nav-right">
+
+    <input type="text" id="search" placeholder="Search Shoes...">
+
+    <div class="cart-icon">
+        🛒 <span id="cart-count">0</span>
+    </div>
+
+</div>
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+Luxury Fashion
+</div>
+
+<div class="menu-toggle">
+☰
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#products">Products</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="nav-right">
+
+<button id="theme-toggle">
+🌙
+</button>
+
+<div class="cart-icon">
+🛒
+<span id="cart-count">0</span>
+</div>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- Hero Section -->
+ <!-- Products Section -->
+
+
+    <h2>Our Latest Shoes</h2>
+
+    <div class="product-container">
+
+        <div class="card">
+            <img src="images/shoe1.jpg" alt="Running Shoe">
+            <h3>Running Shoe</h3>
+            <p>Rs. 4,999</p>
+            <button>Add To Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/shoe2.jpg" alt="Sports Shoe">
+            <h3>Sports Shoe</h3>
+            <p>Rs. 5,999</p>
+            <button>Add To Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/shoe3.jpg" alt="Casual Shoe">
+            <h3>Casual Shoe</h3>
+            <p>Rs. 3,999</p>
+            <button>Add To Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/shoe4.jpg" alt="Sneakers">
+            <h3>Sneakers</h3>
+            <p>Rs. 6,499</p>
+            <button>Add To Cart</button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>
+Premium Clothing Collection 2026
+</h1>
+
+<p>
+
+Discover luxury fashion with modern
+designs and premium quality fabrics.
+
+</p>
+
+<a href="#products" class="primary-btn">
+Shop Now
+</a>
+
+</div>
+
+</section>
+
+<!-- Features -->
+
+<section class="features">
+
+<div class="feature-card">
+
+<i class="fas fa-truck"></i>
+
+<h3>Fast Delivery</h3>
+
+<p>
+Worldwide Fast Shipping
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fas fa-award"></i>
+
+<h3>Premium Quality</h3>
+
+<p>
+Best Fabric Quality
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fas fa-headset"></i>
+
+<h3>24/7 Support</h3>
+
+<p>
+Always Available
+</p>
+
+</div>
+
+</section>
+
+<!-- Products -->
+
+<section class="products" id="products">
+
+<h2>
+Featured Products
+</h2>
+
+<div class="search-box">
+
+<input
+type="text"
+id="product-search"
+placeholder="Search Products">
+
+</div>
+
+<div class="category-buttons">
+
+<button class="filter-btn"
+data-filter="all">
+All
+</button>
+
+<button class="filter-btn"
+data-filter="men">
+Men
+</button>
+
+<button class="filter-btn"
+data-filter="women">
+Women
+</button>
+
+<button class="filter-btn"
+data-filter="kids">
+Kids
+</button>
+
+</div>
+
+<div class="product-grid">
+    <!-- Product 1 -->
+<div class="product-card" data-category="men">
+
+<img src="images/shirt1.jpg" alt="Premium Shirt">
+
+<h3>Premium Shirt</h3>
+
+<p>$49</p>
+
+<button class="wishlist-btn">
+❤️
+</button>
+
+<button
+class="add-cart"
+data-name="Premium Shirt"
+data-price="49">
+Add To Cart
+</button>
+
+</div>
+
+<!-- Product 2 -->
+
+<div class="product-card" data-category="women">
+
+<img src="images/jacket1.jpg" alt="Luxury Jacket">
+
+<h3>Luxury Jacket</h3>
+
+<p>$99</p>
+
+<button class="wishlist-btn">
+❤️
+</button>
+
+<button
+class="add-cart"
+data-name="Luxury Jacket"
+data-price="99">
+Add To Cart
+</button>
+
+</div>
+
+<!-- Product 3 -->
+
+<div class="product-card" data-category="kids">
+
+<img src="images/hoodie1.jpg" alt="Modern Hoodie">
+
+<h3>Modern Hoodie</h3>
+
+<p>$69</p>
+
+<button class="wishlist-btn">
+❤️
+</button>
+
+<button
+class="add-cart"
+data-name="Modern Hoodie"
+data-price="69">
+Add To Cart
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Cart -->
+
+<div class="cart-box">
+
+<h2>Shopping Cart</h2>
+
+<ul id="cart-items"></ul>
+
+<h3>
+Total:
+$<span id="cart-total">0</span>
+</h3>
+
+<button id="clear-cart">
+Clear Cart
+</button>
+
+</div>
+
+<!-- Login Signup -->
+
+<button
+id="open-auth"
+class="auth-btn">
+
+Login / Signup
+
+</button>
+
+<div
+class="auth-popup"
+id="auth-popup">
+
+<div class="auth-box">
+
+<span id="close-auth">
+&times;
+</span>
+
+<h2>User Account</h2>
+
+<input
+type="text"
+id="username"
+placeholder="Username">
+
+<input
+type="email"
+id="email"
+placeholder="Email">
+
+<input
+type="password"
+id="password"
+placeholder="Password">
+
+<button id="signup-btn">
+Sign Up
+</button>
+
+<button id="login-btn">
+Login
+</button>
+
+<p id="auth-message"></p>
+
+</div>
+
+</div>
+
+<!-- Reviews -->
+
+<section class="reviews-section">
+
+<h2>
+Customer Reviews
+</h2>
+
+<div class="review-form">
+
+<input
+type="text"
+id="review-name"
+placeholder="Your Name">
+
+<select id="review-rating">
+
+<option value="5">
+⭐⭐⭐⭐⭐
+</option>
+
+<option value="4">
+⭐⭐⭐⭐
+</option>
+
+<option value="3">
+⭐⭐⭐
+</option>
+
+<option value="2">
+⭐⭐
+</option>
+
+<option value="1">
+⭐
+</option>
+
+</select>
+
+<textarea
+id="review-text"
+placeholder="Write Review">
+</textarea>
+
+<button id="submit-review">
+Submit Review
+</button>
+
+</div>
+
+<div id="reviews-container"></div>
+
+</section>
+<!-- Contact Section -->
+
+<section class="contact-section" id="contact">
+
+<h2>Contact Us</h2>
+
+<div class="contact-form">
+
+<input
+type="text"
+id="contact-name"
+placeholder="Your Name">
+
+<input
+type="email"
+id="contact-email"
+placeholder="Your Email">
+
+<input
+type="tel"
+id="contact-phone"
+placeholder="Phone Number">
+
+<textarea
+id="contact-message"
+placeholder="Write Your Message">
+</textarea>
+
+<button id="send-message">
+Send Message
+</button>
+
+<p id="contact-status"></p>
+
+</div>
+
+</section>
+
+<!-- Newsletter -->
+
+<section class="newsletter">
+
+<h2>Subscribe To Newsletter</h2>
+
+<p>
+Get latest offers and fashion updates.
+</p>
+
+<div class="newsletter-box">
+
+<input
+type="email"
+id="newsletter-email"
+placeholder="Enter Email">
+
+<button id="subscribe-btn">
+Subscribe
+</button>
+
+</div>
+
+<p id="newsletter-message"></p>
+
+</section>
+
+<!-- Checkout -->
+
+<section class="checkout-section">
+
+<h2>Checkout</h2>
+
+<div class="checkout-form">
+
+<input
+type="text"
+id="customer-name"
+placeholder="Full Name">
+
+<input
+type="email"
+id="customer-email"
+placeholder="Email Address">
+
+<input
+type="tel"
+id="customer-phone"
+placeholder="Phone Number">
+
+<input
+type="text"
+id="customer-address"
+placeholder="Delivery Address">
+
+<select id="payment-method">
+
+<option value="">
+Select Payment Method
+</option>
+
+<option>
+Cash On Delivery
+</option>
+
+<option>
+JazzCash
+</option>
+
+<option>
+EasyPaisa
+</option>
+
+</select>
+
+<button id="place-order">
+Place Order
+</button>
+
+<p id="order-status"></p>
+
+</div>
+
+</section>
+
+<!-- Order Tracking -->
+
+<section class="tracking-section">
+
+<h2>Track Your Order</h2>
+
+<div class="tracking-box">
+
+<input
+type="text"
+id="tracking-id"
+placeholder="Enter Order ID">
+
+<button id="track-order">
+Track Order
+</button>
+
+<div id="tracking-result"></div>
+
+</div>
+
+</section>
+
+<!-- Invoice -->
+
+<section class="invoice-section">
+
+<h2>Invoice</h2>
+
+<div id="invoice-box">
+
+<p>
+Invoice will appear here after order.
+</p>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section class="about" id="about">
+
+<h2>About Our Brand</h2>
+
+<p>
+
+Our fashion brand represents quality,
+innovation and modern trends.
+We focus on delivering premium clothing
+with style and comfort.
+
+</p>
+
+</section>
+
+<!-- Footer -->
+
+<footer class="main-footer">
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<h3>Luxury Fashion Store</h3>
+
+<p>
+
+Premium clothing brand delivering
+modern fashion worldwide.
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#products">Products</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+
+<a href="#">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-youtube"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+© 2026 Luxury Fashion Store
+All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<!-- Back To Top -->
+
+<button id="topBtn">
+↑
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>

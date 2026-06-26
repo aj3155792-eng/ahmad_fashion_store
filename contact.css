@@ -1,0 +1,102 @@
+/* ===========================
+   CONTACT PAGE
+=========================== */
+
+.contact-section{
+padding:120px 8%;
+}
+
+.contact-section h2{
+text-align:center;
+font-size:48px;
+margin-bottom:40px;
+color:#60a5fa;
+}
+
+.contact-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:40px;
+max-width:1200px;
+margin:auto;
+}
+
+.contact-info,
+.contact-form-box{
+
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+padding:35px;
+border-radius:20px;
+transition:.4s;
+}
+
+.contact-info:hover,
+.contact-form-box:hover{
+
+transform:translateY(-8px);
+
+}
+
+.contact-info h3{
+font-size:28px;
+margin-bottom:20px;
+}
+
+.contact-info p{
+margin:15px 0;
+line-height:1.8;
+}
+
+.contact-info i{
+color:#60a5fa;
+margin-right:10px;
+}
+
+.contact-form-box input,
+.contact-form-box textarea{
+
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:none;
+outline:none;
+border-radius:12px;
+font-size:16px;
+
+}
+
+.contact-form-box textarea{
+
+height:170px;
+resize:none;
+
+}
+
+.contact-form-box button{
+
+width:100%;
+padding:15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:12px;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.contact-form-box button:hover{
+
+background:#1d4ed8;
+
+}
+
+#contactMessage{
+
+margin-top:15px;
+font-weight:bold;
+text-align:center;
+
+}
